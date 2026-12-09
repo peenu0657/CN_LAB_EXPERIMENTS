@@ -1,3 +1,5 @@
+25MVCSDR0062
+
 # Experiment 1: Network Troubleshooting
 
 ## ipconfig
@@ -24,7 +26,7 @@
 ## getmac
 <img width="695" height="128" alt="getmac" src="https://github.com/user-attachments/assets/55699aa0-d96b-422f-94c5-ff14cfa9ca4b" />
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 # Experiment 2: DNS Client-Server Application
 
@@ -37,3 +39,20 @@
 <img width="535" height="95" alt="image" src="https://github.com/user-attachments/assets/e0223c4a-43b5-412e-aab8-2f4f04ff3059" />
 
 <img width="752" height="164" alt="client output" src="https://github.com/user-attachments/assets/7627c3f4-c0bf-4c81-9b6b-b38be794142e" />
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+# Experiment 3: UDP Client-Server Application
+
+**Aim:** To develop a connectionless client-server application using UDP sockets to exchange messages between a client and a server.
+
+**Files:** `udp_server.py`, `udp_client.py`
+
+## Server Output
+
+<img width="506" height="108" alt="image" src="https://github.com/user-attachments/assets/653dd1a0-b17b-47f1-9a50-640d6e7d9811" />
+
+
+## Client Output
+
+<img width="531" height="164" alt="image" src="https://github.com/user-attachments/assets/610f5be0-ee2c-43ae-8748-62642f30f767" />
