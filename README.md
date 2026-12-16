@@ -56,3 +56,22 @@
 ## Client Output
 
 <img width="531" height="164" alt="image" src="https://github.com/user-attachments/assets/610f5be0-ee2c-43ae-8748-62642f30f767" />
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+---
+
+# Experiment 4: TCP File Transfer
+
+**Aim:** To develop a TCP-based client-server application to transfer files reliably between two systems.
+
+**Files:** `TCP_server.py`, `TCP_client.py`
+
+## Server Output
+<img width="752" height="167" alt="image" src="https://github.com/user-attachments/assets/876c42b0-b8c2-4b8e-99e2-bb7aa5c110f4" />
+
+
+## Client Output
+<img width="876" height="168" alt="image" src="https://github.com/user-attachments/assets/7aa417ed-b595-41fc-8bd7-b11c1a884f74" />
+
+
