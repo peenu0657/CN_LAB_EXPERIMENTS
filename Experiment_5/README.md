@@ -1,8 +1,5 @@
 # Experiment 5: Echo Client, Echo Server and Chat Application Using TCP
 
-## Aim
-To develop an Echo Client and Echo Server, and a two-way Chat application, using TCP sockets in Python.
-
 ## How to Run
 Start the server first, then run the client in a second terminal.
 
@@ -24,3 +21,15 @@ python chat_client.py
 The echo and chat applications were executed successfully using TCP sockets.
 
 ## Output
+
+### Echo Server
+![Echo Server](screenshots/echo_server.png)
+
+### Echo Client
+![Echo Client](screenshots/echo_client.png)
+
+### Chat Server
+![Chat Server](screenshots/chat_server.png)
+
+### Chat Client
+![Chat Client](screenshots/chat_client.png)
